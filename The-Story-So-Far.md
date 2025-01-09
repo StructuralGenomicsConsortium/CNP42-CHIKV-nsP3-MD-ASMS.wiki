@@ -2,7 +2,10 @@
 
 As part of the 8th ASMS Screen, the library of compounds was screened against Chikv nsP3 MD and 7 other proteins that included FUB2, LRRK2ROC, NOVA1, NSP2FL, p53, TOPBP1, and TRIM36. Interestingly, two compounds showed selectivity for nsP3 MD. These compounds are **XS842620a** and **XS379457a** (RA-number to be added):
 
-<a href="url"><img src="https://github.com/user-attachments/assets/464b0fe6-19b0-40ec-a466-c15c28c08c2d" align="centre" height="300" ></a>
+| XS842620a  | |XS379457a |
+| :---: | ---|:----: |
+| ![image](https://github.com/user-attachments/assets/fe639e36-545e-41a5-b9cd-68a1438961f7)  | |![image](https://github.com/user-attachments/assets/3e023cee-74e3-401d-9e51-0b4c69d8328d)  |
+| <a href="url"><img src="https://github.com/user-attachments/assets/9e712c5f-677b-40da-a431-c349de69e979" height="300" ></a>| |<a href="url"><img src="https://github.com/user-attachments/assets/e254582c-a7fc-48e8-b9f7-f2e2badeecdb" height="200" ></a>|
 
 <a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP42-CHIKV-nsP3-MD-ASMS/blob/main/1st%20Expansion%20(1).gif" ></a>
 
