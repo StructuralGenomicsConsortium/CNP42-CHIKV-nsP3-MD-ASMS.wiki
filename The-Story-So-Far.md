@@ -2,7 +2,7 @@ As part of the 8th ASMS Screen, the library of compounds was screened against Ch
 
 <a href="url"><img src="https://github.com/user-attachments/assets/464b0fe6-19b0-40ec-a466-c15c28c08c2d" align="centre" height="300" ></a>
 
-We are now verifying the hits. Simultaneously, we are proceeding towards a small expansion of both hits to understand SAR.
+We are now verifying these hits. Simultaneously, we are proceeding towards a small expansion of both hits to understand SAR.
 
 <a href="url"><img src="https://github.com/user-attachments/assets/81a406a7-9444-4022-b769-381e0a89534f" align="centre" height="400" ></a>
 
