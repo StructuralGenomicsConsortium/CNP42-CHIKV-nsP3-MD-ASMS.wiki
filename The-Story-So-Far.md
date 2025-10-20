@@ -7,7 +7,7 @@ As part of the 8th ASMS Screen, the library of compounds was screened against Ch
 | <a href="url"><img src="https://github.com/user-attachments/assets/fe639e36-545e-41a5-b9cd-68a1438961f7" align="centre" height="70" ></a>| |<a href="url"><img src="https://github.com/user-attachments/assets/3e023cee-74e3-401d-9e51-0b4c69d8328d" align="centre" height="100" ></a> |
 | <a href="url"><img src="https://github.com/user-attachments/assets/9e712c5f-677b-40da-a431-c349de69e979" height="300" ></a>| |<a href="url"><img src="https://github.com/user-attachments/assets/e254582c-a7fc-48e8-b9f7-f2e2badeecdb" height="200" ></a>|
 
-<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP42-CHIKV-nsP3-MD-ASMS/blob/main/1st%20Expansion%20(1).gif" ></a>
+### Expansion 1
 
 We are now verifying these hits. Simultaneously, we are proceeding towards a small expansion of both hits to understand SAR.
 
