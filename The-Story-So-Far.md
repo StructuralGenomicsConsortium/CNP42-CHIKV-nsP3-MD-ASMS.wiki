@@ -1,3 +1,5 @@
+This page is **mothballed** and has been included in the [main CHIKV MD repository](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/wiki).
+
 ### Hit Identification
 
 As part of the 8th ASMS Screen, the library of compounds was screened against Chikv nsP3 MD and 7 other proteins that included FUB2, LRRK2ROC, NOVA1, NSP2FL, p53, TOPBP1, and TRIM36. Interestingly, two compounds showed selectivity for nsP3 MD. These compounds are **XS842620a** and **XS379457a** (RA-0193437-02 and RA-0205500-01 respectively)
